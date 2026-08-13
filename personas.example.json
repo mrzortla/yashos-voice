@@ -1,0 +1,14 @@
+{
+  "coach": {
+    "voice_id": "REPLACE_WITH_VOICE_ID",
+    "note": "Direct, holds you to commitments. Pick something firm."
+  },
+  "watcher": {
+    "voice_id": "REPLACE_WITH_VOICE_ID",
+    "note": "Background monitor. Calm, matter-of-fact."
+  },
+  "assistant": {
+    "voice_id": "REPLACE_WITH_VOICE_ID",
+    "note": "Default. Warm, quick."
+  }
+}
